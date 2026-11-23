@@ -218,3 +218,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# aufgabe blockcodes szenarien und ähnliches
+Blockcodes/szenario*
+
